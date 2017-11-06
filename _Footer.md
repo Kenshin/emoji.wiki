@@ -1,1 +1,1 @@
-一个简单、可靠、纯粹、中文语义化的 Emoji 扩展。</span> <span>&nbsp;©&nbsp;2017 <a href="http://ksria.com/emoji">ksria.com</a> by <a href="http://kenshin.wang" target="_blank">Kenshin Wang</a>
++Emoji : 一个简单、可靠、纯粹、中文语义化的 Emoji 扩展。</span> <span>&nbsp;©&nbsp;2017 <a href="http://ksria.com/emoji">ksria.com</a> by <a href="http://kenshin.wang" target="_blank">Kenshin Wang</a>
