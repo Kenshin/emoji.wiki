@@ -26,6 +26,11 @@
 ---
 请看 <https://github.com/Kenshin/emoji#功能>
 
+支持平台
+---
+[Chrome](https://chrome.google.com/webstore/detail/+emoji/kieghamlkoahkbimidmahcjpikacoclm) 与 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/emoji_cn/)  
+> 即将上架 `QQ 浏览器` 与 `360安全浏览器`
+
 直接插入模式
 ---
 > 当明确知道 Emoji 的名称，或通过关键字查找的结果唯一的话，则直接将 Emoji 插入到触发器中。
